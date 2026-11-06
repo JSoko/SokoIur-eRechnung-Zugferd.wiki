@@ -1,5 +1,3 @@
-Welcome to the SokoIur-eRechnung-Zugferd wiki!
-
 
 ===========================================
 1. HAFTUNGSAUSSCHLUSS
