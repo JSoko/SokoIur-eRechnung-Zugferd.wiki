@@ -1,19 +1,6 @@
 SokoIur eRechnung - Handbuch
 Version: 1.263110792
 
-Inhaltsverzeichnis
-[1. Installation & Ersteinrichtung](https://github.com/JSoko/SokoIur-eRechnung-Zugferd/wiki/Home/_edit#kap1)
-[2. Haftungsausschluss & Datenschutz](https://github.com/JSoko/SokoIur-eRechnung-Zugferd/wiki/Home/_edit#kap2)
-[3. Programmbeschreibung & Aufruf (CLI / GUI)](https://github.com/JSoko/SokoIur-eRechnung-Zugferd/wiki/Home/_edit#kap3)
-[4. Ordnerstruktur und Dateien](https://github.com/JSoko/SokoIur-eRechnung-Zugferd/wiki/Home/_edit#kap4)
-[5. Jahreswechsel](https://github.com/JSoko/SokoIur-eRechnung-Zugferd/wiki/Home/_edit#kap5)
-[6. Mandanten & Datenbanken](https://github.com/JSoko/SokoIur-eRechnung-Zugferd/wiki/Home/_edit#kap6)
-[7. Rechnungspositionen & Leistungszeitraum](https://github.com/JSoko/SokoIur-eRechnung-Zugferd/wiki/Home/_edit#kap7)
-[8. Datumseingaben](https://github.com/JSoko/SokoIur-eRechnung-Zugferd/wiki/Home/_edit#kap8)
-[9. Textformatierungen](https://github.com/JSoko/SokoIur-eRechnung-Zugferd/wiki/Home/_edit#kap9)
-[10. Journal & Auswertungen](https://github.com/JSoko/SokoIur-eRechnung-Zugferd/wiki/Home/_edit#kap10)
-[11. GitHub & Updates](https://github.com/JSoko/SokoIur-eRechnung-Zugferd/wiki/Home/_edit#kap11)
-[12. Lizenzen & Drittparty-Module](https://github.com/JSoko/SokoIur-eRechnung-Zugferd/wiki/Home/_edit#kap12)
 1. Installation & Ersteinrichtung
 Die Anwendung (.exe) ist vollständig portabel und kann in einem beliebigen Ordner auf Ihrem PC abgelegt werden.
 
